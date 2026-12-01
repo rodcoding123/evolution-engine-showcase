@@ -1,7 +1,7 @@
 # Evolution Engine — autonomous product evolution
 
 > **Showcase repository.** The source code is private; this page documents the concept and design.
-> Built by [Roderick Specter](https://github.com/rodcoding123).
+> Built by [Rodrigo Specter](https://github.com/rodcoding123).
 
 Most AI coding workflows improve software by reading code and guessing at problems. Evolution Engine does the opposite: it **uses the product like a real user**, measures what happens, and changes code only when there is evidence that something blocks or degrades the user's goal.
 
@@ -35,4 +35,4 @@ flowchart LR
 
 ---
 
-Reach me through my [GitHub profile](https://github.com/rodcoding123) or Upwork.
+New projects go through **[Outfight](https://outfight.studio)**: [outfight.studio](https://outfight.studio) · rod@outfight.studio
